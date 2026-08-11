@@ -1,5 +1,4 @@
 import streamlit as st
-from openai import OpenAI
 from dotenv import load_dotenv
 from groq import Groq
 import os
@@ -338,7 +337,7 @@ if st.session_state.feedback_shown:
                 Follow this format:
 
                 Overal Score: //Your score
-                
+
                 Feedback: //Here you put your feedback
 
                 Give only the feedback.
